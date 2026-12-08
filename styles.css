@@ -1,0 +1,445 @@
+/* Day Wrap — Obsidian theme variable based styles (light/dark, desktop/mobile) */
+
+.day-wrap-modal .modal-content {
+  padding-top: 8px;
+}
+
+.day-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--text-normal);
+  font-size: var(--font-ui-medium, 14px);
+}
+
+.day-wrap button {
+  touch-action: manipulation;
+}
+
+/* ── Top Bar ──────────────────────────────────────── */
+
+.day-wrap-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.day-wrap-date {
+  font-size: 0.96em;
+  font-weight: 700;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.day-wrap-top-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.day-wrap-segment {
+  display: inline-flex;
+  padding: 2px;
+  gap: 2px;
+  border-radius: 8px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.day-wrap button.day-wrap-seg-btn {
+  height: auto;
+  min-height: 28px;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.84em;
+  font-weight: 550;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.day-wrap button.day-wrap-seg-btn.is-active {
+  background: var(--background-primary);
+  color: var(--text-normal);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+.day-wrap button.day-wrap-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border-radius: 8px;
+  background: transparent;
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.day-wrap button.day-wrap-icon-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+/* ── Progress Bar ─────────────────────────────────── */
+
+.day-wrap-progress-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.day-wrap-progress-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 24px;
+}
+
+.day-wrap-progress-text {
+  font-size: 0.82em;
+  font-weight: 650;
+  color: var(--text-muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.day-wrap button.day-wrap-undo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: auto;
+  min-height: 24px;
+  padding: 2px 9px;
+  border-radius: 6px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.78em;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.day-wrap button.day-wrap-undo-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.day-wrap-progress-bar {
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--background-secondary);
+  overflow: hidden;
+}
+
+.day-wrap-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--interactive-accent);
+  transition: width 180ms ease;
+}
+
+/* ── Focus Task Card ──────────────────────────────── */
+
+.day-wrap-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px 20px;
+  border-radius: 14px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.day-wrap-card-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.day-wrap-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.76em;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.day-wrap-badge.is-overdue {
+  color: var(--color-red, #dc2626);
+  background: rgba(var(--color-red-rgb, 233, 49, 71), 0.14);
+}
+
+.day-wrap-badge.is-today {
+  color: var(--color-orange, #d97706);
+  background: rgba(var(--color-orange-rgb, 236, 117, 0), 0.15);
+}
+
+.day-wrap-badge.is-upcoming {
+  color: var(--text-accent);
+  background: rgba(var(--interactive-accent-rgb, 124, 92, 255), 0.14);
+}
+
+.day-wrap-badge.is-neutral {
+  color: var(--text-muted);
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.day-wrap-source {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.8em;
+  color: var(--text-muted);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.day-wrap button.day-wrap-jump-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: auto;
+  min-height: 26px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  color: var(--text-muted);
+  font-size: 0.76em;
+  font-weight: 550;
+  cursor: pointer;
+}
+
+.day-wrap button.day-wrap-jump-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-accent);
+}
+
+.day-wrap-card-body {
+  font-size: 1.15em;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--text-normal);
+  overflow-wrap: anywhere;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.day-wrap-ref {
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+  font-size: 0.92em;
+}
+
+.day-wrap-code {
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--background-primary);
+  font-size: 0.86em;
+}
+
+/* ── Action Buttons ───────────────────────────────── */
+
+.day-wrap-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.day-wrap button.day-wrap-action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.88em;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  box-shadow: none;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.day-wrap button.day-wrap-action-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.day-wrap button.day-wrap-action-btn.is-done {
+  background: rgba(var(--color-green-rgb, 8, 185, 78), 0.14);
+  border-color: rgba(var(--color-green-rgb, 8, 185, 78), 0.42);
+  color: var(--color-green, #16a34a);
+}
+
+.day-wrap button.day-wrap-action-btn.is-tomorrow {
+  background: rgba(var(--interactive-accent-rgb, 124, 92, 255), 0.14);
+  border-color: rgba(var(--interactive-accent-rgb, 124, 92, 255), 0.42);
+  color: var(--text-accent);
+}
+
+.day-wrap button.day-wrap-action-btn.is-drop {
+  color: var(--color-red, #dc2626);
+  border-color: rgba(var(--color-red-rgb, 233, 49, 71), 0.35);
+}
+
+.day-wrap button.day-wrap-action-btn.is-skip {
+  grid-column: span 2;
+  color: var(--text-muted);
+}
+
+.day-wrap-btn-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.day-wrap-btn-icon svg {
+  width: 15px;
+  height: 15px;
+}
+
+.day-wrap-shortcut-hint {
+  text-align: center;
+  font-size: 0.76em;
+  color: var(--text-faint);
+}
+
+/* ── Empty & Summary States ───────────────────────── */
+
+.day-wrap-empty-card,
+.day-wrap-summary-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  border-radius: 14px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.day-wrap-empty-card {
+  align-items: center;
+  text-align: center;
+  padding: 28px 20px;
+}
+
+.day-wrap-summary-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 4px;
+}
+
+.day-wrap-empty-card h3,
+.day-wrap-summary-head h3 {
+  margin: 0;
+  font-size: 1.12em;
+}
+
+.day-wrap-empty-card p,
+.day-wrap-summary-head p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9em;
+}
+
+.day-wrap-empty-icon {
+  color: var(--text-accent);
+}
+
+.day-wrap-empty-icon svg {
+  width: 32px;
+  height: 32px;
+}
+
+.day-wrap-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.day-wrap-stat-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 2px;
+  padding: 10px 6px;
+  border-radius: 10px;
+  background: var(--background-primary);
+  border: 1px solid var(--background-modifier-border);
+}
+
+.day-wrap-stat-num {
+  font-size: 1.25em;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+
+.day-wrap-stat-box.is-done .day-wrap-stat-num { color: var(--color-green, #16a34a); }
+.day-wrap-stat-box.is-tomorrow .day-wrap-stat-num { color: var(--text-accent); }
+.day-wrap-stat-box.is-drop .day-wrap-stat-num { color: var(--color-red, #dc2626); }
+
+.day-wrap-stat-label {
+  font-size: 0.72em;
+  color: var(--text-muted);
+  line-height: 1.25;
+}
+
+.day-wrap-reflection-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.84em;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.day-wrap-reflection {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  font-size: 0.95em;
+  resize: vertical;
+}
+
+/* ── Mobile / Narrow Width ────────────────────────── */
+
+@media (max-width: 600px) {
+  .day-wrap-actions {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .day-wrap button.day-wrap-action-btn.is-skip {
+    grid-column: 1 / -1;
+  }
+
+  .day-wrap-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .day-wrap-shortcut-hint {
+    display: none;
+  }
+}
